@@ -1,5 +1,7 @@
 # Content engine
 
+![Echo listening at a rock, beside pixel-art speech bubbles](.github/banner.webp)
+
 A Telegram bot that interviews you, turns your answers and notes into LinkedIn and X
 drafts written in your own voice, and blocks anything confidential before a
 model sees it. It exists because generic AI posts read like everyone else's,
